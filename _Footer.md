@@ -1,1 +1,1 @@
-WePush,do something cool
+WePush and we do something cool
