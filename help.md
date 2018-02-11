@@ -58,4 +58,4 @@
 ## 通过SQL导入需要怎么写？
 > 只要查询出的结果集只有一列openid（短信时对应的是手机号）就可以，列名不重要  
 
-  [1]: https://github.com/rememberber/WePush/wiki/%E5%8F%98%E9%87%8F%E6%B6%88%E6%81%AF%E8%AE%BE%E7%BD%AE
+  [1]: https://github.com/rememberber/WePush/wiki/var-message
