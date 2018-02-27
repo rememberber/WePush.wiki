@@ -1,0 +1,33 @@
+## WePush下载地址  
+
+### Windows  
+
+##### [WePush-v1.8.0_180226-x64-Setup.exe]
+##### [WePush-with-jre-v1.8.0_180226-x64-Setup.exe]
+##### [WePush-v1.7.0_180226-x64-Setup.exe]
+##### [WePush-v1.6.0_180222-x64-Setup.exe]
+##### [WePush-v1.5.0-180209-x64-Setup.exe]
+##### [WePush-v1.4.0-180209-x64-Setup.exe]
+##### [WePush-v1.3.0-180207-x64-Setup.exe]
+##### [WePush-v1.2.0-170831-x64-Setup.exe]
+##### [WePush-v1.0.1-170626-x64-Setup.exe]
+##### [WePush-v1.0.0-170622-x64-Setup.exe]
+
+### Mac OS  
+
+##### [v_1.8.0_180226.app]
+##### [v_1.8.0_180226-with-jre.app]
+
+[WePush-v1.8.0_180226-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.8.0_180226-x64-Setup.exe
+[WePush-with-jre-v1.8.0_180226-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-with-jre-v1.8.0_180226-x64-Setup.exe
+[WePush-v1.7.0_180226-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.7.0_180226-x64-Setup.exe
+[WePush-v1.6.0_180222-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.6.0_180222-x64-Setup.exe
+[WePush-v1.5.0-180209-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.5.0-180209-x64-Setup.exe
+[WePush-v1.4.0-180209-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.4.0-180209-x64-Setup.exe
+[WePush-v1.3.0-180207-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.3.0-180207-x64-Setup.exe
+[WePush-v1.2.0-170831-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.2.0-170831-x64-Setup.exe
+[WePush-v1.0.1-170626-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.0.1-170626-x64-Setup.exe
+[WePush-v1.0.0-170622-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.0.0-170622-x64-Setup.exe
+
+[v_1.8.0_180226.app]: http://download.zhoubochina.com/mac/v_1.8.0_180226/WePush.app.zip
+[v_1.8.0_180226-with-jre.app]: http://download.zhoubochina.com/mac/v_1.8.0_180226/WePushWithJre.app.zip
