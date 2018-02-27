@@ -1,4 +1,4 @@
-## WePush下载地址  
+## WePush下载地址(Windows/Mac OS)  
 
 ### Windows  
 
