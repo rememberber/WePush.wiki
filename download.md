@@ -2,6 +2,8 @@
 
 ### Windows  
 
+##### [WePush-v2.0.1_180401-x64-Setup.exe]
+##### [WePush-with-jre-v2.0.1_180401-x64-Setup.exe]
 ##### [WePush-v2.0.0_180319-x64-Setup.exe]
 ##### [WePush-with-jre-v2.0.0_180319-x64-Setup.exe]
 ##### [WePush-v1.10.0_180316-x64-Setup.exe]
@@ -30,6 +32,8 @@
 ##### [v_1.8.0_180226.app]
 ##### [v_1.8.0_180226-with-jre.app]
 
+[WePush-v2.0.1_180401-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v2.0.1_180401-x64-Setup.exe
+[WePush-with-jre-v2.0.1_180401-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-with-jre-v2.0.1_180401-x64-Setup.exe
 [WePush-v2.0.0_180319-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v2.0.0_180319-x64-Setup.exe
 [WePush-with-jre-v2.0.0_180319-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-with-jre-v2.0.0_180319-x64-Setup.exe
 [WePush-v1.10.0_180316-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.10.0_180316-x64-Setup.exe
