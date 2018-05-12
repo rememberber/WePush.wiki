@@ -27,6 +27,8 @@
 
 ### Mac OS  
 
+##### [v_2.1.0_180509.app]
+##### [v_2.1.0_180509-with-jre.app]
 ##### [v_2.0.2_180401.app]
 ##### [v_2.0.2_180401-with-jre.app]
 ##### [v_2.0.1_180401.app]
@@ -63,6 +65,8 @@
 [WePush-v1.0.1-170626-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.0.1-170626-x64-Setup.exe
 [WePush-v1.0.0-170622-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v1.0.0-170622-x64-Setup.exe
 
+[v_2.1.0_180509.app]: http://download.zhoubochina.com/mac/v_2.1.0_180509/WePush.app.zip
+[v_2.1.0_180509-with-jre.app]: http://download.zhoubochina.com/mac/v_2.1.0_180509/WePushWithJre.app.zip
 [v_2.0.2_180401.app]: http://download.zhoubochina.com/mac/v_2.0.2_180401/WePush.app.zip
 [v_2.0.2_180401-with-jre.app]: http://download.zhoubochina.com/mac/v_2.0.2_180401/WePushWithJre.app.zip
 [v_2.0.1_180401.app]: http://download.zhoubochina.com/mac/v_2.0.1_180401/WePush.app.zip
