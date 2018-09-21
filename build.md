@@ -31,7 +31,7 @@ maven build即可
 ## 如何打包
 先将IntelliJ设置一下：  
 ![IntelliJ GUI Designer设置](https://github.com/rememberber/WePush/blob/master/screen_shoot/%E5%9B%BE%E5%83%8F%20218.png?raw=true)
-选择“Binary class files”
+选择“** Binary class files **”
 然后maven package打包即可
 
 ## 如何将打包后的文件进一步打包成exe
