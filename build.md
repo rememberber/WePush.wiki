@@ -21,6 +21,10 @@ mvn install:install-file -Dfile=E:\IdeaWorkspace\fangxuele-tool-wechat-push\src\
 需要且仅能在IntelliJ里面打开GUI Form文件来进行界面的拖拽设计  
 GUI Form文件所在路径：com/fangxuele/tool/wechat/push/ui/MainWindow.form
 
+需要将IntelliJ设置一下：  
+![IntelliJ GUI Designer设置](https://github.com/rememberber/WePush/blob/master/screen_shoot/%E5%9B%BE%E5%83%8F%20218.png?raw=true)
+选择“**Java source code**”
+
 ## 调试运行
 唯一入口类：  
 com.fangxuele.tool.wechat.push.ui.MainWindow
@@ -29,9 +33,7 @@ com.fangxuele.tool.wechat.push.ui.MainWindow
 maven build即可  
 
 ## 如何打包
-先将IntelliJ设置一下：  
-![IntelliJ GUI Designer设置](https://github.com/rememberber/WePush/blob/master/screen_shoot/%E5%9B%BE%E5%83%8F%20218.png?raw=true)
-选择“**Binary class files**”
+
 然后maven package打包即可
 
 ## 如何将打包后的文件进一步打包成exe
