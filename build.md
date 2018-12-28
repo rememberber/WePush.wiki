@@ -2,7 +2,7 @@
 
 ## 首先这是一个maven工程
 和普通maven工程一样，  
-除了，有几个jar在maven中央仓库是没有的，  
+除了，**有几个jar在maven中央仓库是没有的，**  
 所以这几个jar需要先install到本地repo，  
 所在的路径：src/main/lib  
 需要将它们maven install到本地repository  
