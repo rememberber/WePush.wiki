@@ -6,9 +6,9 @@
 所以这几个jar需要先install到本地repo，  
 所在的路径：src/main/lib  
 需要将它们maven install到本地repository  
-也可以通过WePush已经集成的maven插件自动install，
-自动install方法：IDEA->maven->Lifecycle->clean
-手动install命令示例：  
+也可以通过WePush已经集成的maven插件自动install，  
+**自动install方法：**IDEA->maven->Lifecycle->clean  
+**手动install命令示例：**  
 ### 安装darcula到本地仓库命令示例 ###
 ```shell
 mvn install:install-file -Dfile=E:\IdeaWorkspace\fangxuele-tool-wechat-push\src\main\lib\darcula.jar -DgroupId=com.darcula -DartifactId=darcula-lnf -Dpackaging=jar -Dversion=1.0 -DgeneratePom=true -DcreateChecksum=true
