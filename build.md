@@ -7,7 +7,7 @@
 所在的路径：src/main/lib  
 需要将它们maven install到本地repository  
 也可以通过WePush已经集成的maven插件自动install，  
-**自动install方法：**IDEA->maven->Lifecycle->clean  
+**自动install方法：** IDEA->maven->Lifecycle->clean  
 **手动install命令示例：**  
 ### 安装darcula到本地仓库命令示例 ###
 ```shell
