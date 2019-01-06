@@ -7,6 +7,9 @@
 
 > <img alt="WePush" src="https://github.com/rememberber/WePush/blob/master/screen_shoot/var-msg-2.png?raw=true">
 
+### **注意**：2.3.3及以后版本的变量消息命名方式变更为velocity模板格式，且变量命名为var1,var2,var3……
+
+> <img alt="WePush" src="https://github.com/rememberber/WePush/blob/master/screen_shoot/var-msg-4.png?raw=true">
 
 ### 最终效果示例：
 
