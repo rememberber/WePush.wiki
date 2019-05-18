@@ -41,6 +41,6 @@ maven build即可
 然后maven package打包即可
 
 ## 如何将打包后的文件进一步打包成exe
-使用Launch4j将mvn package后的主入口jar：fangxuele-tool-wechat-push-1.0.jar打包成WePush.exe;
-具体方法请参考Launch4j官网Doc：http://launch4j.sourceforge.net/docs.html
-使用SetupFactory将package后的/lib连同上面的WePush.exe打包成安装文件
++ 使用Launch4j将mvn package后的主入口jar：fangxuele-tool-wechat-push-1.0.jar打包成WePush.exe;  
+具体方法请参考Launch4j官网Doc：http://launch4j.sourceforge.net/docs.html  
++ 使用SetupFactory将package后的/lib连同上面的WePush.exe打包成安装文件
