@@ -79,7 +79,7 @@
 
 ### Linux
 
-[![v3.3.0_190608](v3.3.0_190608)](http://download.zhoubochina.com/linux/WePush-3.3.0.zip)  
+[![v3.3.0_190608]](http://download.zhoubochina.com/linux/WePush-3.3.0.zip)  
 
 [WePush-v3.3.0_190608-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v3.3.0_190608-x64-Setup.exe
 [WePush-with-jre-v3.3.0_190608-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-with-jre-v3.3.0_190608-x64-Setup.exe
