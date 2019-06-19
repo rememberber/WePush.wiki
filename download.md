@@ -1,6 +1,7 @@
 ## WePush下载地址(Windows/Mac OS/Linux)  
 
-### Windows  
+<details>
+<summary>Windows</summary>
 
 [WePush-v3.4.0_190619-x64-Setup.exe](http://download.zhoubochina.com/exe/WePush-v3.4.0_190619-x64-Setup.exe)  
 [WePush-with-jre-v3.4.0_190619-x64-Setup.exe](http://download.zhoubochina.com/exe/WePush-with-jre-v3.4.0_190619-x64-Setup.exe)  
@@ -49,7 +50,10 @@
 [WePush-v1.0.1-170626-x64-Setup.exe]  
 [WePush-v1.0.0-170622-x64-Setup.exe]  
 
-### Mac OS  
+</details>
+
+<details>
+<summary>Mac OS</summary>
 
 [v_3.4.0_190619.app]  
 [v_3.3.0_190608.app]  
@@ -80,10 +84,15 @@
 [v_1.8.0_180226.app]  
 [v_1.8.0_180226-with-jre.app]  
 
-### Linux
+</details>
+
+<details>
+<summary>Linux</summary>
 
 [v3.4.0_190619](http://download.zhoubochina.com/linux/WePush-3.4.0.zip)  
 [v3.3.0_190608](http://download.zhoubochina.com/linux/WePush-3.3.0.zip)  
+
+</details>
 
 [WePush-v3.3.0_190608-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-v3.3.0_190608-x64-Setup.exe
 [WePush-with-jre-v3.3.0_190608-x64-Setup.exe]: http://download.zhoubochina.com/exe/WePush-with-jre-v3.3.0_190608-x64-Setup.exe
