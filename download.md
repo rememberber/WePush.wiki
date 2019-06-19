@@ -2,6 +2,8 @@
 
 ### Windows  
 
+##### [WePush-v3.4.0_190619-x64-Setup.exe](http://download.zhoubochina.com/exe/WePush-v3.4.0_190619-x64-Setup.exe) 
+##### [WePush-with-jre-v3.4.0_190619-x64-Setup.exe](http://download.zhoubochina.com/exe/WePush-with-jre-v3.4.0_190619-x64-Setup.exe)   
 ##### [WePush-v3.3.0_190608-x64-Setup.exe]
 ##### [WePush-with-jre-v3.3.0_190608-x64-Setup.exe]
 ##### [WePush-v3.2.1_190603-x64-Setup.exe]
