@@ -46,11 +46,11 @@
 > 推送完毕后会提示保存此次推送成功、推送失败和未推送的数据  
 
 ## 变量消息及如何设置变量消息？  
- [参考变量消息设置][1]
+[参考变量消息设置](https://github.com/rememberber/WePush/wiki/var-message)
 
 ## 暂停/中断后怎样继续？
 > 暂停后WePush会自动保存已发送和未发送的数据  
-> 在“准备目标用户”tab下的“从历史导入”可以选择这部分数据继续发送  
+> 在“推送历史管理”tab下选择需要重新发送的积累，点击“重发”可以选择这部分数据继续发送  
 
 ## 发送预览消息失败如何处理？
 > 根据提示的错误解决就行了  
@@ -69,4 +69,3 @@
    <img alt="WePush" src="http://download.zhoubochina.com/file/wepush-wechat-group.jpg" height="200" >
   </a>
 </p>
-  [1]: https://github.com/rememberber/WePush/wiki/var-message
