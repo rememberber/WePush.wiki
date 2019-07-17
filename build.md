@@ -31,7 +31,7 @@ GUI Form文件所在路径：com/fangxuele/tool/wechat/push/ui/MainWindow.form
 
 ## 调试运行
 唯一入口类：  
-com.fangxuele.tool.wechat.push.ui.MainWindow
+com.fangxuele.tool.push.App
 
 ## 如何build
 maven build即可  
