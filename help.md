@@ -72,9 +72,9 @@
 ## 通过SQL导入需要怎么写？
 > 只要查询出的结果集只有一列openid（短信时对应的是手机号）就可以，列名不重要  
 
-## 微信交流群：
+## QQ交流群：
 <p align="left">
   <a href="https://gitee.com/zhoubochina/WePush/wikis/help">
-   <img alt="WePush" src="http://download.zhoubochina.com/file/wepush-wechat-group.jpg" height="200" >
+   <img alt="WePush" src="http://download.zhoubochina.com/file/wepush-qq-group.png" height="200" >
   </a>
 </p>
