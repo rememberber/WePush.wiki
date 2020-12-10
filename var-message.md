@@ -19,3 +19,6 @@
 ### 最终效果示例：
 
 > <img alt="WePush" src="https://github.com/rememberber/WePush/blob/master/screen_shoot/var-msg-3.png?raw=true">
+
+### 支持的变量列表
+https://github.com/rememberber/WePush/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E5%8F%98%E9%87%8F%E5%88%97%E8%A1%A8
