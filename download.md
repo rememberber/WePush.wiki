@@ -1,5 +1,12 @@
 ## WePush下载地址(Windows/Mac OS/Linux)  
 
+https://gitee.com/zhoubochina/WePush/releases
+
+
+***
+
+历史版本
+
 ### 蓝奏云：
 #### Windows:
 https://wws.lanzous.com/b01zuj7ib
